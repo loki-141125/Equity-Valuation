@@ -1,9 +1,3 @@
-Here is the plain text for your README file. I have written this exactly how a developer would write it—direct, slightly opinionated, and focused on the "why" and "how."
-
-Copy and paste the text below into your `README.md` file.
-
----
-
 # Project: Automated DCF Valuation Engine
 
 ### Why I built this
